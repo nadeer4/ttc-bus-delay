@@ -137,7 +137,3 @@ The cleaned dataset is included (`data/processed/`, 20 MB compressed), so notebo
 - [TTC Routes and Schedules](https://open.toronto.ca/dataset/ttc-routes-and-schedules/) (stop locations), City of Toronto Open Data
 
 City of Toronto data is used under the [Open Government Licence – Toronto](https://open.toronto.ca/open-data-licence/). The remaining coordinates come from © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
-
-## About this project
-
-This is a personal project. I chose it because the TTC's delay log is one of the richest public datasets on how a transit network actually performs, yet hardly anyone uses it, because it is so messy. I did all of it myself: cleaning the data, geocoding, clustering, running the statistical tests and making every figure.
