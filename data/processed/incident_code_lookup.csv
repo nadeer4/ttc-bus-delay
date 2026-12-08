@@ -1,0 +1,41 @@
+code,description,incident_group
+EFB,BODY,Mechanical / equipment
+EFCAN,CANCELLATION,Mechanical / equipment
+EFD,DOORS,Mechanical / equipment
+EFDB,DISC BRAKES,Mechanical / equipment
+EFHVA,HEAT / VENT / AC,Mechanical / equipment
+EFO,OTHER,Mechanical / equipment
+EFP,PROPULSION,Mechanical / equipment
+EFRA,RAMP ISSUES,Mechanical / equipment
+MFDV,ON DIVERSION,Diversion
+MFESA,NO OPERATOR AVAILABLE DUE TO ESA,Operator / staffing
+MFFD,FARE DISPUTE,Security
+MFLD,LABOUR DISPUTE,General delay / other
+MFO,OTHER,General delay / other
+MFPI,COLLISION/PERSONAL INJURY - TTC NOT INVOLVED,Collision
+MFPR,HELD BY PARADES/MARCHES,General delay / other
+MFS,FIRE / SMOKE,Medical / emergency
+MFSAN,UNSANITARY,Cleaning
+MFSH,USED AS SHUTTLE BUS,Bus reassigned (off route / shuttle)
+MFTO,ILL OPERATOR & NON CHARGEABLE OPERATOR ISSUES,Operator / staffing
+MFUI,ILL CUSTOMER - TRANSPORTED,Medical / emergency
+MFUIR,ILL CUSTOMER - TRANSPORTATION DECLINED,Medical / emergency
+MFUS,UNABLE TO MAINTAIN SCHEDULE,General delay / other
+MFVIS,VISION ISSUES,Vision (CAD/AVL system)
+MFWEA,WEATHER RELATED,Weather
+PFO,OTHER,General delay / other
+PFPD,TTC COLLISION - PROPERTY DAMAGE,Collision
+SFAE,ASSAULT - EMPLOYEE,Security
+SFAP,ASSAULT - PATRON,Security
+SFDP,DISORDERLY PATRON,Security
+SFO,OTHER,Security
+SFPOL,HELD DUE TO POLICE INVESTIGATION,Security
+SFSA,ASSAULT - SEXUAL,Security
+SFSP,SUSPICIOUS PACKAGE,Security
+TFCNO,NO OPERATOR AVAILABLE,Operator / staffing
+TFLF,LATE ENTERING SERVICE - FIRST VEHICLE,Operator / staffing
+TFLL,LATE VEHICLE - ROUTE,Operator / staffing
+TFO,OTHER - SWITCH VIOLATION,General delay / other
+TFOI,ON BOARD INJURY,Medical / emergency
+TFPD,TTC COLLISION - PROPERTY DAMAGE,Collision
+TFPI,TTC COLLISION - PERSONAL INJURY,Collision

@@ -1,0 +1,9 @@
+# Raw TTC files are large: download them as described in data/README.md
+data/raw/*
+!data/raw/.gitkeep
+data/processed/cleaning_log.csv
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.venv/
+venv/

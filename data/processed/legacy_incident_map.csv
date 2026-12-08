@@ -1,0 +1,34 @@
+incident_raw,incident_desc,incident_group
+Mechanical,Mechanical,Mechanical / equipment
+Late Leaving Garage - Mechanical,Late Leaving Garage - Mechanical,Mechanical / equipment
+Late Entering Service - Mechanical,Late Entering Service - Mechanical,Mechanical / equipment
+Overhead,Overhead,Mechanical / equipment
+Rail/Switches,Rail/Switches,Mechanical / equipment
+Utilized Off Route,Utilized Off Route,Bus reassigned (off route / shuttle)
+Utilizing Off Route,Utilized Off Route,Bus reassigned (off route / shuttle)
+General Delay,General Delay,General delay / other
+Held By,Held By,General delay / other
+Late,Late,General delay / other
+Late Leaving Garage,Late Leaving Garage,Late leaving garage (unspecified)
+Late Entering Service,Late Entering Service,Late leaving garage (unspecified)
+Late Leaving Garage - Operator,Late Leaving Garage - Operator,Operator / staffing
+Late Leaving Garage - Management,Late Leaving Garage - Management,Operator / staffing
+Late Leaving Garage - Operations,Late Leaving Garage - Operations,Operator / staffing
+Late Leaving Garage - Vision,Late Leaving Garage - Vision,Vision (CAD/AVL system)
+Operations - Operator,Operations - Operator,Operator / staffing
+Operations,Operations - Operator,Operator / staffing
+Management,Management,Operator / staffing
+Investigation,Investigation,Investigation
+Diversion,Diversion,Diversion
+Emergency Services,Emergency Services,Medical / emergency
+Security,Security,Security
+Securitty,Security,Security
+Collision - TTC,Collision - TTC,Collision
+Collision - TTC Involved,Collision - TTC,Collision
+Road Blocked - NON-TTC Collision,Road Blocked - Non-TTC Collision,Collision
+Road Block - Non-TTC Collision,Road Blocked - Non-TTC Collision,Collision
+Roadblock by Collision - Non-TTC,Road Blocked - Non-TTC Collision,Collision
+Cleaning,Cleaning,Cleaning
+Cleaning - Unsanitary,Cleaning - Unsanitary,Cleaning
+Cleaning - Disinfection,Cleaning - Disinfection,Cleaning
+Vision,Vision,Vision (CAD/AVL system)
